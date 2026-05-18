@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Paneer veg toast</title>
+  <rect width="640" height="400" fill="#e9fff8"/>
+  <rect x="190" y="104" width="260" height="190" rx="44" fill="#d89046"/>
+  <rect x="216" y="130" width="208" height="136" rx="28" fill="#ffd166"/>
+  <rect x="249" y="164" width="42" height="42" rx="10" fill="#ffffff"/>
+  <rect x="315" y="168" width="42" height="42" rx="10" fill="#ffffff"/>
+  <circle cx="378" cy="235" r="17" fill="#ff6b6b"/>
+  <circle cx="270" cy="232" r="17" fill="#20c7b5"/>
+  <path d="M180 312h280" stroke="#17151f" stroke-width="18" stroke-linecap="round"/>
+</svg>

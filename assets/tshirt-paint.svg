@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Palette Mode T-shirt</title>
+  <rect width="640" height="480" fill="#fff7d7"/>
+  <path d="M189 84l76 38h110l76-38 85 92-67 63v176H171V239l-67-63z" fill="#d9c7ff"/>
+  <path d="M265 122c11 34 98 34 110 0" fill="none" stroke="#fffaf3" stroke-width="14" stroke-linecap="round"/>
+  <path d="M320 213c68 0 110 40 100 91-7 38-37 58-72 48-18-5-29 9-37 21-11 16-39 9-56-5-30-24-45-61-31-94 15-36 49-61 96-61z" fill="#fffaf3"/>
+  <circle cx="286" cy="268" r="22" fill="#ff6b6b"/>
+  <circle cx="349" cy="260" r="22" fill="#20c7b5"/>
+  <circle cx="376" cy="315" r="22" fill="#4f7cff"/>
+  <circle cx="304" cy="326" r="22" fill="#ffd166"/>
+  <circle cx="329" cy="301" r="20" fill="#d9c7ff"/>
+  <text x="320" y="399" fill="#17151f" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle">PALETTE MODE</text>
+</svg>

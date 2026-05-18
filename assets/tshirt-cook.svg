@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Cook Code Repeat T-shirt</title>
+  <rect width="640" height="480" fill="#e9fff8"/>
+  <path d="M189 84l76 38h110l76-38 85 92-67 63v176H171V239l-67-63z" fill="#b7f4e7"/>
+  <path d="M265 122c11 34 98 34 110 0" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M260 282h120v36c0 39-27 68-60 68s-60-29-60-68z" fill="#ffffff"/>
+  <path d="M382 292h41c19 0 31 13 31 30s-12 30-31 30h-24" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+  <path d="M282 251c-7-22 18-25 10-48M321 251c-8-26 22-31 12-60M360 251c-7-22 18-25 10-48" fill="none" stroke="#ff6b6b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M221 212l-28 28 28 28M419 212l28 28-28 28" fill="none" stroke="#17151f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="402" fill="#17151f" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="middle">COOK CODE REPEAT</text>
+</svg>

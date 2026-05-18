@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Colorful rice bowl</title>
+  <rect width="640" height="400" fill="#f2efff"/>
+  <ellipse cx="320" cy="250" rx="178" ry="88" fill="#17151f"/>
+  <ellipse cx="320" cy="220" rx="168" ry="86" fill="#ffffff"/>
+  <path d="M188 219c78-64 185-73 281-8" fill="none" stroke="#ffd166" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="254" cy="196" r="27" fill="#20c7b5"/>
+  <circle cx="332" cy="188" r="25" fill="#ff6b6b"/>
+  <circle cx="401" cy="213" r="24" fill="#56c271"/>
+  <path d="M256 253c48 22 103 22 151 0" fill="none" stroke="#4f7cff" stroke-width="18" stroke-linecap="round"/>
+</svg>

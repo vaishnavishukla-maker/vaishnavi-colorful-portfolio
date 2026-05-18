@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 820" role="img" aria-labelledby="title desc">
+  <title id="title">Vaishnavi creative collage</title>
+  <desc id="desc">A colorful abstract collage representing coding, painting, cooking, and T-shirt design.</desc>
+  <rect width="720" height="820" rx="54" fill="#fffaf3"/>
+  <path d="M62 154c68-92 187-126 310-93 161 43 256 172 260 330 4 164-97 291-244 335-124 37-269 9-344-104-87-131-80-336 18-468z" fill="#17151f"/>
+  <circle cx="196" cy="208" r="84" fill="#ffd166"/>
+  <circle cx="521" cy="188" r="62" fill="#20c7b5"/>
+  <circle cx="545" cy="559" r="112" fill="#ff6b6b"/>
+  <rect x="116" y="326" width="298" height="204" rx="24" fill="#ffffff"/>
+  <rect x="144" y="362" width="134" height="18" rx="9" fill="#4f7cff"/>
+  <rect x="144" y="402" width="214" height="18" rx="9" fill="#20c7b5"/>
+  <rect x="144" y="442" width="96" height="18" rx="9" fill="#8f5cff"/>
+  <path d="M455 314c34 16 70 51 75 92 6 51-35 92-86 87-48-5-82-46-79-93 3-58 47-106 90-86z" fill="#ffd166"/>
+  <path d="M468 351c-21 12-33 31-32 56 1 24 17 43 39 50" fill="none" stroke="#17151f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M286 604c49-52 132-41 163 20 26 52-5 117-64 134-74 22-152-26-151-88 1-24 17-49 52-66z" fill="#20c7b5"/>
+  <path d="M202 622l78-86 58 52-78 86z" fill="#ffffff"/>
+  <path d="M247 546l34-38 58 52-34 38z" fill="#ff6b6b"/>
+  <path d="M134 174l44 44-44 44M264 174l-44 44 44 44" fill="none" stroke="#17151f" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M506 224c26 0 48 20 48 45v24h-96v-24c0-25 21-45 48-45z" fill="#ffffff"/>
+  <path d="M453 292h108v36c0 35-23 60-54 60s-54-25-54-60z" fill="#ffffff"/>
+  <path d="M514 292h54" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M458 636c36 0 66 29 66 66h-132c0-37 30-66 66-66z" fill="#8f5cff"/>
+  <path d="M418 702h80v35h-80z" fill="#ffffff"/>
+  <circle cx="596" cy="372" r="28" fill="#4f7cff"/>
+  <circle cx="111" cy="591" r="35" fill="#56c271"/>
+  <path d="M104 716c60 25 120 25 180 0" fill="none" stroke="#ffd166" stroke-width="20" stroke-linecap="round"/>
+</svg>
